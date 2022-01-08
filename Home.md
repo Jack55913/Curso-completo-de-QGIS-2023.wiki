@@ -1,4 +1,4 @@
-Welcome to the Curso-completo-de-QGIS-2023 wiki!
+¡Bienvenido a la wiki del Curso Completo de QGIS 2023!
 
 # CONCEPTOS BÁSICOS
 
@@ -96,7 +96,7 @@ Welcome to the Curso-completo-de-QGIS-2023 wiki!
 * Dividir capa vectorial
 
 
-#TELEDETECCIÓN - TERRENO Y PROCESAMIENTO DE IMÁGENES MULTIESPECTRALES
+# TELEDETECCIÓN - TERRENO Y PROCESAMIENTO DE IMÁGENES MULTIESPECTRALES
 
 
 * Descarga de DEM 12.5m y 30m
@@ -136,7 +136,7 @@ Welcome to the Curso-completo-de-QGIS-2023 wiki!
 * Calcular índice NDWI
 
 
-#DISEÑO CARTOGRÁFICO
+# DISEÑO CARTOGRÁFICO
 
 * Introducción al diseño cartográfico
 * Interfaz del diseñador de impresión
