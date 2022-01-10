@@ -1,2 +1,0 @@
-¿Qué son los mapas?
- ...?

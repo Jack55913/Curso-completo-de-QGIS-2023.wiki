@@ -1,0 +1,3 @@
+¿Qué son los sistemas de información geográfica?
+
+son...
